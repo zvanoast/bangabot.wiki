@@ -17,4 +17,6 @@
 
 * Text adventure? Warzone text adventure? lol
 
-* Bangabot joins channels randomly and plays audio clips/checks for sleepy babies 
+* Bangabot joins channels randomly and plays audio clips/checks for sleepy babies
+
+* Remind Me feature. "!remindme 3 days tell Keith to f off"
