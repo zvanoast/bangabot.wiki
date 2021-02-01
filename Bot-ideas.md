@@ -17,3 +17,4 @@
 
 * Text adventure? Warzone text adventure? lol
 
+* Bangabot joins channels randomly and plays audio clips/checks for sleepy babies 
